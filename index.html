@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+</head>
+
+<body>
+
+    <section id="Registration" class="py-5">
+        <div class="container text-center">
+            <div class="img mb-4">
+                <img src="img/logo-be01d065.png" alt="" class="img-flui">
+            </div>
+            <div class="box py-4 px-3 rounded-4">
+                <h2 class="mb-4">Students System</h2>
+                <form data-type="add">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="fa-solid fa-user"></i></span>
+                        <input type="text" class="form-control" name="firstName" placeholder="FirstName *" required>
+                    </div>
+                    <p class="alert alert-danger text-start d-none"></p>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="fa-solid fa-user"></i></span>
+                        <input type="text" class="form-control" name="lastName" placeholder="LastName *" required>
+                    </div>
+                    <p class="alert alert-danger text-start d-none"></p>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="fa-solid fa-envelope"></i></span>
+                        <input type="text" class="form-control" name="email" placeholder="Email *" required>
+                    </div>
+                    <p class="alert alert-danger text-start d-none"></p>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="fa-solid fa-hashtag"></i></span>
+                        <input type="text" class="form-control" name="age" placeholder="Age *" required>
+                    </div>
+                    <p class="alert alert-danger text-start d-none"></p>
+                    <div class="input-group mb-3">
+                        <span class="input-group-text"><i class="fa-solid fa-mobile"></i></span>
+                        <input type="text" class="form-control" name="phone" placeholder="Phone *" required>
+                    </div>
+                    <p class="alert alert-danger text-start d-none"></p>
+                    <button class="btn btn-success w-100">Add</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="Filtration" class="pb-5">
+        <div class="container">
+            <div class="input-group mb-3">
+                <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" class="form-control" name="Search" placeholder="Search" required>
+            </div>
+        </div>
+    </section>
+
+    <section id="Student">
+        <div class="container">
+            <div class="cover">
+                <table class="table rounded-3 overflow-hidden">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">FirstName</th>
+                        <th scope="col">LastName</th>
+                        <th scope="col">Age</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Phone</th>
+                        <th scope="col">Option</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/global-function.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
